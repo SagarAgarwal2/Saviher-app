@@ -1,4 +1,4 @@
-# SheShield App Setup Guide
+# Saviher App Setup Guide
 
 ## Environment Variables Setup
 
@@ -12,11 +12,6 @@ FIREBASE_PROJECT_ID=your_project_id
 FIREBASE_STORAGE_BUCKET=your_project.appspot.com
 FIREBASE_MESSAGING_SENDER_ID=your_sender_id
 FIREBASE_APP_ID=your_app_id
-
-# Twilio Configuration (for SMS features)
-TWILIO_ACCOUNT_SID=your_twilio_account_sid
-TWILIO_AUTH_TOKEN=your_twilio_auth_token
-TWILIO_PHONE_NUMBER=your_twilio_phone_number
 
 # Google Gemini AI (for chat features)
 GEMINI_API_KEY=your_gemini_api_key
@@ -36,9 +31,8 @@ SUPABASE_ANON_KEY=your_supabase_anon_key
 - ✅ Automatic profile picture updates
 
 ### 2. Contact Support
-- ✅ Phone support: +918005626743
-- ✅ Email support: support@sheshield.com
-- ✅ Website support: https://sheshield.com
+- ✅ Email support: saviher.dev@gmail.com
+- ✅ Website support: https://saviher.vercel.app/
 - ✅ Multiple contact options
 - ✅ Support hours information
 - ✅ Emergency guidance
@@ -119,6 +113,5 @@ SUPABASE_ANON_KEY=your_supabase_anon_key
 ## Support
 
 For technical support, contact:
-- Phone: +918005626743
-- Email: support@sheshield.com
-- Website: https://sheshield.com 
+- Email: saviher.dev@gmail.com
+- Website: https://saviher.vercel.app/

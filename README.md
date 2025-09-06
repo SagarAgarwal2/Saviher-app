@@ -1,10 +1,10 @@
-# saviher
+# Saviher
 
 A Flutter-based application focused on women's safety and empowerment.
 
 ## Overview
 
-SheShield is a comprehensive platform designed to enhance women's safety and provide essential resources for empowerment. The application combines modern technology with user-friendly interfaces to create a secure and supportive environment.
+Saviher is a comprehensive platform designed to enhance women's safety and provide essential resources for empowerment. The application combines modern technology with user-friendly interfaces to create a secure and supportive environment.
 
 ## Features
 
@@ -27,12 +27,12 @@ SheShield is a comprehensive platform designed to enhance women's safety and pro
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/sheshield.git
+git clone https://github.com/yourusername/saviher.git
 ```
 
 2. Navigate to the project directory:
 ```bash
-cd sheshield
+cd saviher
 ```
 
 3. Install dependencies:
@@ -47,11 +47,11 @@ flutter run
 
 ## Contributing
 
-We welcome contributions to SheShield! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
+We welcome contributions to Saviher! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
 
 ## Security
 
-Security is our top priority. If you discover any security-related issues, please email us at security@sheshield.com instead of using the issue tracker.
+Security is our top priority. If you discover any security-related issues, please email us at saviher.dev@gmail.com instead of using the issue tracker.
 
 ## License
 
@@ -59,12 +59,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Contact
 
-- Website: [www.sheshield.com](https://www.sheshield.com)
-- Email: contact@sheshield.com
-- Twitter: [@SheShieldApp](https://twitter.com/SheShieldApp)
+- Website: https://saviher.vercel.app/
+- Email: saviher.dev@gmail.com
+- Twitter: [@SaviherApp](https://twitter.com/SaviherApp)
 
 ## Acknowledgments
 
-- Thanks to all contributors who have helped shape SheShield
+- Thanks to all contributors who have helped shape Saviher
 - Special thanks to the Flutter community for their excellent documentation and support
 
